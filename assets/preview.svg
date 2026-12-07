@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="tlBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f5f7"/>
+      <stop offset="100%" stop-color="#e7f3ef"/>
+    </linearGradient>
+    <filter id="tlShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#tlBg)"/>
+  <rect x="44" y="36" width="1112" height="648" rx="22" fill="#ffffff" stroke="#d2d2d7" filter="url(#tlShadow)"/>
+  <!-- Header -->
+  <rect x="44" y="36" width="1112" height="68" rx="22" fill="#fbfbfd"/>
+  <rect x="44" y="82" width="1112" height="22" fill="#fbfbfd"/>
+  <line x1="44" y1="104" x2="1156" y2="104" stroke="#e5e5ea"/>
+  <rect x="72" y="52" width="36" height="36" rx="10" fill="#e6f8eb"/>
+  <circle cx="90" cy="70" r="10" fill="none" stroke="#248a3d" stroke-width="1.8"/>
+  <line x1="86" y1="74" x2="86" y2="69" stroke="#248a3d" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="90" y1="74" x2="90" y2="66" stroke="#248a3d" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="94" y1="74" x2="94" y2="68" stroke="#248a3d" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="122" y="68" font-family="-apple-system, sans-serif" font-size="18" font-weight="600" fill="#1d1d1f">Token Lens</text>
+  <text x="122" y="86" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Live Token Microscope · Prefix Cache Hit Rate · Context Bloat Profiler</text>
+  <rect x="766" y="54" width="256" height="32" rx="10" fill="#ededf0"/>
+  <rect x="769" y="57" width="82" height="26" rx="8" fill="#ffffff" filter="url(#tlShadow)"/>
+  <text x="810" y="74" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#1d1d1f">Overview</text>
+  <text x="894" y="74" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Sessions</text>
+  <text x="978" y="74" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Pricing</text>
+  <rect x="1034" y="54" width="96" height="32" rx="16" fill="#0071e3"/>
+  <text x="1082" y="74" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="500" fill="#ffffff">Export CSV</text>
+
+  <!-- KPI Cards -->
+  <g transform="translate(72,126)">
+    <rect x="0" y="0" width="248" height="92" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="18" y="28" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Total Tokens (30d)</text>
+    <text x="18" y="66" font-family="-apple-system, sans-serif" font-size="28" font-weight="600" fill="#1d1d1f">12.84M</text>
+
+    <rect x="268" y="0" width="248" height="92" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="286" y="28" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Prefix Cache Hit Rate</text>
+    <text x="286" y="66" font-family="-apple-system, sans-serif" font-size="28" font-weight="600" fill="#248a3d">91.4%</text>
+    <circle cx="474" cy="46" r="22" fill="none" stroke="#ededf0" stroke-width="6"/>
+    <circle cx="474" cy="46" r="22" fill="none" stroke="#34c759" stroke-width="6" stroke-dasharray="138" stroke-dashoffset="12" stroke-linecap="round" transform="rotate(-90 474 46)"/>
+
+    <rect x="536" y="0" width="248" height="92" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="554" y="28" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Est. Cache Savings</text>
+    <text x="554" y="66" font-family="-apple-system, sans-serif" font-size="28" font-weight="600" fill="#248a3d">$2.86</text>
+
+    <rect x="804" y="0" width="252" height="92" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="822" y="28" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Est. Spend (Local)</text>
+    <text x="822" y="66" font-family="-apple-system, sans-serif" font-size="28" font-weight="600" fill="#1d1d1f">$0.49</text>
+  </g>
+
+  <!-- Daily Stacked Bar Chart -->
+  <rect x="72" y="238" width="1056" height="240" rx="16" fill="#ffffff" stroke="#e5e5ea"/>
+  <text x="94" y="268" font-family="-apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d1d1f">Daily Prefix Cache Hit vs Uncached Input</text>
+  <circle cx="940" cy="264" r="5" fill="#34c759"/>
+  <text x="952" y="268" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Cached Read</text>
+  <circle cx="1040" cy="264" r="5" fill="#0071e3"/>
+  <text x="1052" y="268" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Uncached</text>
+  <line x1="94" y1="316" x2="1104" y2="316" stroke="#f0f0f3" stroke-dasharray="4 4"/>
+  <line x1="94" y1="366" x2="1104" y2="366" stroke="#f0f0f3" stroke-dasharray="4 4"/>
+  <line x1="94" y1="416" x2="1104" y2="416" stroke="#f0f0f3" stroke-dasharray="4 4"/>
+  <g transform="translate(108,296)">
+    <rect x="0" y="62" width="44" height="16" rx="4" fill="#0071e3"/><rect x="0" y="76" width="44" height="74" rx="4" fill="#34c759"/>
+    <rect x="82" y="42" width="44" height="18" rx="4" fill="#0071e3"/><rect x="82" y="58" width="44" height="92" rx="4" fill="#34c759"/>
+    <rect x="164" y="74" width="44" height="12" rx="4" fill="#0071e3"/><rect x="164" y="84" width="44" height="66" rx="4" fill="#34c759"/>
+    <rect x="246" y="28" width="44" height="22" rx="4" fill="#0071e3"/><rect x="246" y="48" width="44" height="102" rx="4" fill="#34c759"/>
+    <rect x="328" y="48" width="44" height="16" rx="4" fill="#0071e3"/><rect x="328" y="62" width="44" height="88" rx="4" fill="#34c759"/>
+    <rect x="410" y="18" width="44" height="20" rx="4" fill="#0071e3"/><rect x="410" y="36" width="44" height="114" rx="4" fill="#34c759"/>
+    <rect x="492" y="54" width="44" height="14" rx="4" fill="#0071e3"/><rect x="492" y="66" width="44" height="84" rx="4" fill="#34c759"/>
+    <rect x="574" y="32" width="44" height="18" rx="4" fill="#0071e3"/><rect x="574" y="48" width="44" height="102" rx="4" fill="#34c759"/>
+    <rect x="656" y="46" width="44" height="16" rx="4" fill="#0071e3"/><rect x="656" y="60" width="44" height="90" rx="4" fill="#34c759"/>
+    <rect x="738" y="12" width="44" height="22" rx="4" fill="#0071e3"/><rect x="738" y="32" width="44" height="118" rx="4" fill="#34c759"/>
+    <rect x="820" y="38" width="44" height="14" rx="4" fill="#0071e3"/><rect x="820" y="50" width="44" height="100" rx="4" fill="#34c759"/>
+    <rect x="902" y="24" width="44" height="18" rx="4" fill="#0071e3"/><rect x="902" y="40" width="44" height="110" rx="4" fill="#34c759"/>
+  </g>
+
+  <!-- Tool Bloat List -->
+  <rect x="72" y="496" width="1056" height="160" rx="16" fill="#ffffff" stroke="#e5e5ea"/>
+  <text x="94" y="526" font-family="-apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d1d1f">Context Bloat Attribution by Tool</text>
+  <line x1="94" y1="544" x2="1104" y2="544" stroke="#f0f0f3"/>
+  <text x="94" y="570" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#1d1d1f">read_file</text>
+  <text x="1104" y="570" text-anchor="end" font-family="-apple-system, sans-serif" font-size="13" fill="#6e6e73">~84.2K tok (320 KB)</text>
+  <line x1="94" y1="586" x2="1104" y2="586" stroke="#f0f0f3"/>
+  <text x="94" y="610" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#1d1d1f">bash_exec</text>
+  <text x="1104" y="610" text-anchor="end" font-family="-apple-system, sans-serif" font-size="13" fill="#6e6e73">~31.5K tok (119 KB)</text>
+  <line x1="94" y1="626" x2="1104" y2="626" stroke="#f0f0f3"/>
+  <text x="94" y="646" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#1d1d1f">grep_search</text>
+  <text x="1104" y="646" text-anchor="end" font-family="-apple-system, sans-serif" font-size="13" fill="#6e6e73">~12.8K tok (48 KB)</text>
+</svg>
